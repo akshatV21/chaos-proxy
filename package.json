@@ -1,5 +1,5 @@
 {
-  "name": "chaosproxy",
+  "name": "@akshatv21/chaosproxy",
   "version": "1.0.0",
   "description": "The localhost saboteur. Test your UI's resilience by breaking your API on purpose.",
   "author": "Akshat Vishwakarma <a.vishwakarma1021@gmail.com> (https://vishwakarma.pro)",
