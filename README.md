@@ -2,7 +2,7 @@
 
 **The localhost saboteur. Test your UI's resilience by breaking your API on purpose.**
 
-![NPM Version](https://img.shields.io/npm/v/chaos-proxy?style=flat-square) ![License](https://img.shields.io/npm/l/chaos-proxy?style=flat-square) ![Build Status](https://img.shields.io/github/actions/workflow/status/anomalyco/chaos-proxy/build.yml?style=flat-square)
+![NPM Version](https://img.shields.io/npm/v/chaos-proxy?style=flat-square) ![License](https://img.shields.io/npm/l/chaos-proxy?style=flat-square)
 
 ---
 
