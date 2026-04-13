@@ -1,0 +1,13 @@
+{
+    "server": {
+        "port": 3000,
+        "target": "http://localhost:8080"
+    },
+    "global": {
+        "delay": "200-400",
+        "failure": {
+            "rate": 0.5,
+            "codes": [500, 503]
+        }
+    }
+}
