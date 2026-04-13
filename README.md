@@ -2,7 +2,7 @@
 
 **The localhost saboteur. Test your UI's resilience by breaking your API on purpose.**
 
-![NPM Version](https://img.shields.io/npm/v/chaos-proxy?style=flat-square) ![License](https://img.shields.io/npm/l/chaos-proxy?style=flat-square) ![Build Status](https://img.shields.io/github/actions/workflow/status/anomalyco/chaosproxy/build.yml?style=flat-square)
+![NPM Version](https://img.shields.io/npm/v/chaos-proxy?style=flat-square) ![License](https://img.shields.io/npm/l/chaos-proxy?style=flat-square) ![Build Status](https://img.shields.io/github/actions/workflow/status/anomalyco/chaos-proxy/build.yml?style=flat-square)
 
 ---
 
@@ -19,7 +19,7 @@ If you only test against a "perfect" backend, you're ignoring the most critical 
 Install ChaosProxy globally via npm:
 
 ```bash
-npm install -g chaos-proxy
+npm install -g @akshatv21/chaosproxy
 ```
 
 ## ⚡ Quick Start
@@ -27,7 +27,7 @@ npm install -g chaos-proxy
 The fastest way to start is by using CLI flags. Proxy your traffic to a backend running on port `8080`, listen on port `3000`, and add a static `500ms` delay to every request:
 
 ```bash
-chaosproxy start -t http://localhost:8080 -p 3000 -d 500
+chaos start -t http://localhost:8080 -p 3000 -d 500
 ```
 
 **What happens next?**
@@ -106,8 +106,8 @@ Want to contribute to the chaos? We'd love the help!
 1. **Clone and Install**
 
    ```bash
-   git clone https://github.com/anomalyco/chaosproxy.git
-   cd chaosproxy
+   git clone https://github.com/anomalyco/chaos-proxy.git
+   cd chaos-proxy
    npm install
    ```
 
